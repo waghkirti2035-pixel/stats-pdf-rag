@@ -2,6 +2,8 @@
 
 A Retrieval-Augmented Generation (RAG) chatbot for asking grounded, citation-backed questions about uploaded statistics PDF textbooks.
 
+**Live Demo:** https://stats-pdf-rag-kxmdskzljfmyxp9fojfjwh.streamlit.app/
+
 ---
 
 ## 2. Project Overview
