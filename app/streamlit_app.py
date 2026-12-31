@@ -43,6 +43,16 @@ def _load_vector_store(store_dir: str, index_mtime: float) -> FAISSVectorStore:
     return FAISSVectorStore.load(store_dir)
 
 
+def _get_gemini_api_key() -> str | None:
+    """Read Gemini API key from Streamlit Cloud secrets when available."""
+    try:
+        key = st.secrets.get("GEMINI_API_KEY") or st.secrets.get("GOOGLE_API_KEY")
+        return str(key).strip() if key else None
+    except Exception:
+        # No secrets.toml locally — let GeminiGenerator fall back to .env.
+        return None
+
+
 def _render_sources(sources: list[dict[str, Any]]) -> None:
     """Render citation details in a collapsible expander."""
     if not sources:
@@ -217,6 +227,7 @@ def main() -> None:
                     min_score=min_score,
                 )
                 generator = GeminiGenerator(
+                    api_key=_get_gemini_api_key(),
                     model_name=gemini_model,
                     temperature=temperature,
                 )
