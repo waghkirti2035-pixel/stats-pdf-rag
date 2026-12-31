@@ -225,10 +225,11 @@ Open **http://localhost:8501** in your browser:
 
 ## 13. Screenshots
 
-Add screenshots of your running Streamlit interface here (for example under `docs/screenshots/`):
+### Formula Q&A with Rendered LaTeX, Inline Citations & Sidebar Controls
+![Stats PDF RAG interface answering sample mean definition and formula with rendered LaTeX and expanded Sources panel](docs/screenshots/sample_mean_formula.png)
 
-- *Home & Sidebar (PDF upload, indexing settings, active vector store)* — `docs/screenshots/sidebar.png`
-- *Chat Q&A with Inline Citations & Expanded Sources Panel* — `docs/screenshots/chat_qa.png`
+### Conceptual Overview Q&A with Multi-Source Citations
+![Stats PDF RAG answering an overview of statistical inference citing multiple textbook pages](docs/screenshots/statistical_inference_qa.png)
 
 ---
 
